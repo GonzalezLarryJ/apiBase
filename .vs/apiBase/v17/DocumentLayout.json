@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\desa2025\\apiBase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|c:\\desa2025\\apibase\\apibase\\repository\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|solutionrelative:apibase\\repository\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|c:\\desa2025\\apibase\\apibase\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|solutionrelative:apibase\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|c:\\desa2025\\apibase\\apibase\\dto\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|solutionrelative:apibase\\dto\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|c:\\desa2025\\apibase\\apibase\\repository\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|solutionrelative:apibase\\repository\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|c:\\desa2025\\apibase\\apibase\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|solutionrelative:apibase\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|c:\\desa2025\\apibase\\apibase\\services\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|solutionrelative:apibase\\services\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|c:\\desa2025\\apibase\\apibase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E482CAE-6979-43BC-BACF-F0266D4EA782}|apiBase\\apiBase.csproj|solutionrelative:apibase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\desa2025\\apiBase\\apiBase\\Repository\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "apiBase\\Repository\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\desa2025\\apiBase\\apiBase\\Repository\\IUsuarioRepository.cs",
+              "RelativeToolTip": "apiBase\\Repository\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:51:42.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\desa2025\\apiBase\\apiBase\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "apiBase\\Services\\UsuarioService.cs",
+              "ToolTip": "C:\\desa2025\\apiBase\\apiBase\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "apiBase\\Services\\UsuarioService.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAwwIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:43:38.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUsuarioService.cs",
+              "DocumentMoniker": "C:\\desa2025\\apiBase\\apiBase\\Services\\IUsuarioService.cs",
+              "RelativeDocumentMoniker": "apiBase\\Services\\IUsuarioService.cs",
+              "ToolTip": "C:\\desa2025\\apiBase\\apiBase\\Services\\IUsuarioService.cs",
+              "RelativeToolTip": "apiBase\\Services\\IUsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:42:46.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\desa2025\\apiBase\\apiBase\\Program.cs",
+              "RelativeDocumentMoniker": "apiBase\\Program.cs",
+              "ToolTip": "C:\\desa2025\\apiBase\\apiBase\\Program.cs",
+              "RelativeToolTip": "apiBase\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:23:10.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioDTO.cs",
+              "DocumentMoniker": "C:\\desa2025\\apiBase\\apiBase\\DTO\\UsuarioDTO.cs",
+              "RelativeDocumentMoniker": "apiBase\\DTO\\UsuarioDTO.cs",
+              "ToolTip": "C:\\desa2025\\apiBase\\apiBase\\DTO\\UsuarioDTO.cs",
+              "RelativeToolTip": "apiBase\\DTO\\UsuarioDTO.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:59:22.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\desa2025\\apiBase\\apiBase\\Repository\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "apiBase\\Repository\\UsuarioRepository.cs",
+              "ToolTip": "C:\\desa2025\\apiBase\\apiBase\\Repository\\UsuarioRepository.cs",
+              "RelativeToolTip": "apiBase\\Repository\\UsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:09:40.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\desa2025\\apiBase\\apiBase\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "apiBase\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\desa2025\\apiBase\\apiBase\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "apiBase\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwEUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:42:30.73Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
